@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Cafe</title>
+
+  <!-- Tailwind CDN (tanpa install) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    .fade {
+      animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body class="bg-black text-white">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 w-full bg-black/70 backdrop-blur border-b border-white/10 z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center px-6 py-4">
+    <h1 class="text-2xl font-bold">Aurora<span class="text-orange-400">Cafe</span></h1>
+
+    <nav class="hidden md:flex gap-6 text-sm">
+      <a href="#home" class="hover:text-orange-400">Home</a>
+      <a href="#menu" class="hover:text-orange-400">Menu</a>
+      <a href="#about" class="hover:text-orange-400">About</a>
+    </nav>
+
+    <button class="bg-orange-500 px-4 py-2 rounded-full hover:bg-orange-400 transition">
+      Order
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="h-screen flex items-center justify-center text-center relative">
+
+  <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070"
+       class="absolute inset-0 w-full h-full object-cover"/>
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative z-10 fade px-6">
+    <p class="text-orange-400 tracking-[0.3em] mb-4">PREMIUM CAFE</p>
+    <h2 class="text-5xl md:text-6xl font-bold mb-6">Modern Dining Experience</h2>
+    <p class="text-gray-300 mb-8">Elegant food, cozy place, unforgettable taste.</p>
+
+    <button class="bg-orange-500 px-8 py-3 rounded-full hover:bg-orange-400">
+      Explore Menu
+    </button>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-20 px-6 bg-neutral-900">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+
+    <div class="p-6 bg-white/5 rounded-2xl border border-white/10">
+      <h3 class="text-xl font-bold mb-2">Fresh Food</h3>
+      <p class="text-gray-400">Ingredients always fresh and premium quality.</p>
+    </div>
+
+    <div class="p-6 bg-white/5 rounded-2xl border border-white/10">
+      <h3 class="text-xl font-bold mb-2">Cozy Place</h3>
+      <p class="text-gray-400">Modern aesthetic cafe interior design.</p>
+    </div>
+
+    <div class="p-6 bg-white/5 rounded-2xl border border-white/10">
+      <h3 class="text-xl font-bold mb-2">Fast Service</h3>
+      <p class="text-gray-400">Friendly staff and quick service.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="py-20 px-6">
+  <div class="max-w-6xl mx-auto text-center mb-12">
+    <h2 class="text-4xl font-bold">Popular Menu</h2>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+    <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+           class="h-60 w-full object-cover"/>
+      <div class="p-4">
+        <h3 class="font-bold text-xl">Burger</h3>
+        <p class="text-orange-400">$12</p>
+      </div>
+    </div>
+
+    <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9"
+           class="h-60 w-full object-cover"/>
+      <div class="p-4">
+        <h3 class="font-bold text-xl">Pasta</h3>
+        <p class="text-orange-400">$18</p>
+      </div>
+    </div>
+
+    <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947"
+           class="h-60 w-full object-cover"/>
+      <div class="p-4">
+        <h3 class="font-bold text-xl">Steak</h3>
+        <p class="text-orange-400">$25</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 px-6 bg-neutral-900">
+  <div class="max-w-6xl mx-auto text-center">
+    <h2 class="text-4xl font-bold mb-4">About Us</h2>
+    <p class="text-gray-400 max-w-2xl mx-auto">
+      We are a modern cafe that focuses on quality food, aesthetic place, and premium experience for every customer.
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-10 text-center border-t border-white/10">
+  <p class="text-gray-500">© 2026 Aurora Cafe. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
